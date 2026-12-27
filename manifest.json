@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "generated": "2026-12-27",
+ "baseUrl": "https://github.com/Kanuni6/SesliKitaplik-Ses-Modelleri/releases/download/v1",
+ "engines": {
+  "ema": {
+   "versionCode": 2026122701,
+   "versionName": "1.3.0",
+   "source": "canberkkkkkk/ema-lightning",
+   "files": [
+    {
+     "name": "text.onnx",
+     "size": 4805561,
+     "sha256": "ae0b6c51223f29e642ad47dc2b3a8be36eb878d9602dc437749059d44af6e984",
+     "url": "https://github.com/Kanuni6/SesliKitaplik-Ses-Modelleri/releases/download/v1/ema_text.onnx"
+    },
+    {
+     "name": "sound.onnx",
+     "size": 61776671,
+     "sha256": "da323dd4bf096631f09ec8959666de96ef5f20cdd9966dc1a3d5c67e29ed2cf0",
+     "url": "https://github.com/Kanuni6/SesliKitaplik-Ses-Modelleri/releases/download/v1/ema_sound.onnx"
+    },
+    {
+     "name": "decoder.onnx",
+     "size": 12145996,
+     "sha256": "5ddcc26b205ffd3720c770242d447c7b7ab2ea740449b742f73f622dbab230b2",
+     "url": "https://github.com/Kanuni6/SesliKitaplik-Ses-Modelleri/releases/download/v1/ema_decoder.onnx"
+    },
+    {
+     "name": "meta.json",
+     "size": 404,
+     "sha256": "c46ff67ecce508d7236575f1698c61b26ec304f03855ead33f8a044da8c57a3f",
+     "url": "https://github.com/Kanuni6/SesliKitaplik-Ses-Modelleri/releases/download/v1/ema_meta.json"
+    }
+   ]
+  },
+  "piper": {
+   "versionCode": 2024122401,
+   "versionName": "24.12.2024",
+   "source": "csukuangfj/vits-piper-tr_TR-fahrettin-medium",
+   "files": [
+    {
+     "name": "piper-tr.onnx",
+     "size": 63201422,
+     "sha256": "5809ca3765979ec7bb419ef67a86e0348bcf605cc70a9818417c62d473059c0c",
+     "url": "https://github.com/Kanuni6/SesliKitaplik-Ses-Modelleri/releases/download/v1/piper_tr_TR-fahrettin-medium.onnx"
+    },
+    {
+     "name": "piper-tr.onnx.json",
+     "size": 5022,
+     "sha256": "93741b234acc5f123430a0e343f619e01cfda6b1dc0970ee80bce7da22b1a09b",
+     "url": "https://github.com/Kanuni6/SesliKitaplik-Ses-Modelleri/releases/download/v1/piper_tr_TR-fahrettin-medium.onnx.json"
+    },
+    {
+     "name": "tokens.txt",
+     "size": 954,
+     "sha256": "620e1aecf1a68fea3ba5850d137b0138fa2037c9b372dad13b95a2a215d0849a",
+     "url": "https://github.com/Kanuni6/SesliKitaplik-Ses-Modelleri/releases/download/v1/piper_tokens.txt"
+    }
+   ]
+  }
+ }
+}
